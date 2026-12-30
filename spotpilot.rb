@@ -5,21 +5,21 @@
 class Spotpilot < Formula
   desc "Control Spotify from the command line — built for AI agents"
   homepage "https://github.com/ignatij/spotpilot"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.2/spotpilot_darwin_amd64.tar.gz"
-      sha256 "38e01652b40e94190116ef7fea8c6ae30f8d40880e163678f61348d279d6ebdc"
+      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.3/spotpilot_darwin_amd64.tar.gz"
+      sha256 "8bf52b1304a6f85a27e691c86fc4857d81ae2dc22a3ef204c2f726eff5f65cbd"
 
       define_method(:install) do
         bin.install "spotpilot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.2/spotpilot_darwin_arm64.tar.gz"
-      sha256 "38b58f14b6b6d0d979754588bc49b589738ff1b883b081f61fab4a6a6fd56d1b"
+      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.3/spotpilot_darwin_arm64.tar.gz"
+      sha256 "334c22b0f66e10cf0f2db29fae35655bffa32dc7141d85c650ad312ad0f7db07"
 
       define_method(:install) do
         bin.install "spotpilot"
@@ -29,15 +29,15 @@ class Spotpilot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.2/spotpilot_linux_amd64.tar.gz"
-      sha256 "a3c41b2bb279b1a04c8503de478a050bb8a0402d2812ea67692ed0a1ebeda416"
+      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.3/spotpilot_linux_amd64.tar.gz"
+      sha256 "eeee25d9c5225190b30b151b0542fe1518c56ee8ba05f78bb8a69e6ef0521c3a"
       define_method(:install) do
         bin.install "spotpilot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.2/spotpilot_linux_arm64.tar.gz"
-      sha256 "3135b1e38e1db24cd806dd28f34887d46493b4f7f643b2f48434f6712a3b4e73"
+      url "https://github.com/ignatij/spotpilot/releases/download/v0.3.3/spotpilot_linux_arm64.tar.gz"
+      sha256 "e88acb772caead1ce3de37d89c10f1409297a8795d9bdeaffc6f8c9fb8e22a47"
       define_method(:install) do
         bin.install "spotpilot"
       end
